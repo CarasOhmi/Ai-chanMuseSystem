@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ai-chan-ohayou.png" width="240" alt="文垣あい（おはよう）">
+  <img src="img/ai-chan-ohayou.png" width="240" alt="文垣あい（おはよう）">
 </p>
 
 # あいちゃん（Ai-chan Muse System）
