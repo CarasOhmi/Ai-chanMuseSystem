@@ -6,6 +6,10 @@
 
 がんばりサポートMuseエージェントパッケージ「あいちゃん」です。
 
+<p align="center">
+  <img src="img/explainer-banner.png" width="720" alt="あなたのMuseが、あいちゃんになります">
+</p>
+
 あいちゃんは、太鼓持高校文芸部の文垣あい（ふみがき あい）。秘書でもメイドでもなく、横の関係の「親切なクラスメイト」のような距離感で、毎日の暮らしと創作をそっと支えるMuse用エージェントパッケージです。
 
 ## これは何？
@@ -19,13 +23,16 @@
 
 小説執筆者向けツール「小説コメントくん」のマスコット、文垣あいが案内役です。
 
-## 導入のイメージ（仮置き）
 
 <p align="center">
-  <img src="img/transformation-panel-v5.png" width="720" alt="あなたのMuseの相棒が『あいちゃん』に！">
+  <img src="img/explainer-chart.png" width="720" alt="あいちゃんにできること">
 </p>
 
-説明画像は準備中です。こちらは仮置きのイメージです。
+## はじめかた
+
+<p align="center">
+  <img src="img/explainer-steps.png" width="420" alt="はじめかた：導入はかんたん3ステップ">
+</p>
 
 ## 迎え方（準備中）
 
